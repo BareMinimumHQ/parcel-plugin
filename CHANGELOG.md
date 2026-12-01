@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.1...v1.3.2) (2026-12-01)
+
+
+### Documentation
+
+* update Parcel repository links ([#28](https://github.com/BareMinimumHQ/parcel-plugin/issues/28)) ([0b4ed6a](https://github.com/BareMinimumHQ/parcel-plugin/commit/0b4ed6a903fe022654916b32c599af2fc83b287d))
+
 ## [1.3.1](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.0...v1.3.1) (2026-11-25)
 
 
