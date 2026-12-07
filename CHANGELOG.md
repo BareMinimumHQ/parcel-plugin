@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.3.2](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.1...v1.3.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* expand Claude listing description ([#33](https://github.com/BareMinimumHQ/parcel-plugin/issues/33)) ([199d8c8](https://github.com/BareMinimumHQ/parcel-plugin/commit/199d8c82f90c7e55c268486b7c527e9cc5296afc))
+* narrow Parcel skill trigger ([#30](https://github.com/BareMinimumHQ/parcel-plugin/issues/30)) ([03bf17a](https://github.com/BareMinimumHQ/parcel-plugin/commit/03bf17a1ebb927aeff4c7779ef3a471b69894179))
+* sync plugin versions in release PR ([#31](https://github.com/BareMinimumHQ/parcel-plugin/issues/31)) ([a1c11de](https://github.com/BareMinimumHQ/parcel-plugin/commit/a1c11dea6402a3cc4a588045af62943114e7f75a))
+* update Claude listing icon and description ([#32](https://github.com/BareMinimumHQ/parcel-plugin/issues/32)) ([09c2450](https://github.com/BareMinimumHQ/parcel-plugin/commit/09c2450eaba8132f43d0152743dc7fe744ad1af8))
+
+
+### Documentation
+
+* update Parcel repository links ([#28](https://github.com/BareMinimumHQ/parcel-plugin/issues/28)) ([0b4ed6a](https://github.com/BareMinimumHQ/parcel-plugin/commit/0b4ed6a903fe022654916b32c599af2fc83b287d))
+
 ## [1.3.1](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.0...v1.3.1) (2026-11-25)
 
 
