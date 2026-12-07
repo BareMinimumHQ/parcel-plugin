@@ -69,6 +69,7 @@ test("shared presentation reaches both hosts without OpenAI metadata", () => {
   plugin.documentationUrl = "https://example.com/docs";
   plugin.description = "Shared description";
   plugin.shortDescription = "Short description";
+  plugin.listingDescription = "Directory listing description";
   const withProvider = generatedManifests(plugin, mcp);
   delete plugin.extensions;
   const withoutProvider = generatedManifests(plugin, mcp);
@@ -82,7 +83,7 @@ test("shared presentation reaches both hosts without OpenAI metadata", () => {
   assert.equal(claude.displayName, "Shared name");
   assert.equal(claude.supportUrl, "https://example.com/support");
   assert.equal(claude.documentationUrl, "https://example.com/docs");
-  assert.equal(claude.description, "Short description");
+  assert.equal(claude.description, "Directory listing description");
   assert.equal(codex.interface.shortDescription, "Short description");
   assert.equal(codex.interface.longDescription, "Shared description");
   assert.equal(portable.description, codex.interface.longDescription);
