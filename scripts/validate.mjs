@@ -95,9 +95,13 @@ function checkPackagedLinks(directory) {
   }
 }
 checkPackagedLinks(packageRoot);
-for (const field of ["logo", "composerIcon", "logoDark", "composerIconDark"])
-  assert.equal(codex.interface[field], claude.icon);
-const logo = readFileSync(packaged("assets/logo.png"));
+for (const field of ["composerIcon", "logoDark", "composerIconDark"])
+  assert.equal(codex.interface[field], codex.interface.logo);
+const logo = readFileSync(packaged(codex.interface.logo));
+assert.ok(
+  readFileSync(packaged(claude.icon)).equals(logo),
+  "Claude's listing icon must match the shared Parcel logo",
+);
 assert.deepEqual(
   logo.subarray(0, 8),
   Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]),
