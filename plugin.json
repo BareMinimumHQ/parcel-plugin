@@ -4,7 +4,7 @@
   "version": "1.3.1",
   "description": "Parcel keeps your job search organized, from identifying promising roles to preparing for interviews. Bring your career profile, opportunities, tailored resumes, cover letters, and preparation together in one place. Work with your preferred assistant to compare roles, prepare stronger applications, and pick up where you left off—with your saved work ready for the next step.",
   "shortDescription": "Organize your job search.",
-  "claudeDescription": "Organize your job search. Compare job roles, tailor resumes and cover letters, and prepare for interviews using your saved career profile and job details.",
+  "listingDescription": "Organize your job search. Compare job roles, tailor resumes and cover letters, and prepare for interviews using your saved career profile and job details.",
   "author": {
     "name": "Bare Minimum",
     "email": "contact@workinparcel.com",
