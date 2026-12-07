@@ -15,7 +15,12 @@
         },
         { "type": "docs", "section": "Documentation", "hidden": false }
       ],
-      "extra-files": ["plugin.json"]
+      "extra-files": [
+        "plugin.json",
+        "plugins/parcel/plugin.json",
+        "plugins/parcel/.codex-plugin/plugin.json",
+        "plugins/parcel/.claude-plugin/plugin.json"
+      ]
     }
   }
 }

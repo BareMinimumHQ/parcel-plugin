@@ -29,7 +29,7 @@ The repository-root `plugin.json` is the authoring source. Its root fields hold 
 
 `assets/logo.png` is the shared provider icon: the dark blue mark on a rounded paper off-white (`#f8f7f4`) tile with transparent corners. All listing and composer fields use it in both themes. It is the only packaged brand asset; the website owns the transparent source mark.
 
-The repository-root README.md is the user-documentation source. The same generation command copies it verbatim into plugins/parcel/README.md. Validation checks exact equality, including extracted release archives. Use absolute links that work in both locations; the shared README omits decorative bundled images to avoid Claude policy holds. CI checks synchronization, and the release workflow regenerates and commits the copy with its manifests.
+The repository-root README.md is the user-documentation source. The same generation command copies it verbatim into plugins/parcel/README.md. Validation checks exact equality, including extracted release archives. Use absolute links that work in both locations; the shared README omits decorative bundled images to avoid Claude policy holds. CI and release checks require the copy to be current.
 
 ## Checks and releases
 
@@ -47,7 +47,7 @@ npm exec --yes --package=@anthropic-ai/claude-code@2.1.282 -- claude plugin vali
 
 Validation checks generated metadata against the source, including archives after extraction. Packaging rejects escaping paths, symlinks, LFS pointers, case collisions, oversized files, and private app bindings. It creates a deterministic ZIP, checksum, and inventory outside the installed plugin. Check mode does not rewrite files.
 
-Release Please owns versions and tags. It updates the repository-root source; the release workflow regenerates and commits all packaged manifests on the release PR. The tagged release must already contain those generated files. Do not bump a generated version or create a tag manually.
+Release Please owns versions and tags. It updates the root version and the three packaged manifest version fields in the same release PR commit. If another generated manifest gains a version field, add it to `extra-files` in `release-please-config.json`. The release workflow checks the candidate and tagged files against the generator. Do not bump a generated version or create a tag manually.
 
 For coordinated server and guidance changes, keep the plugin PR open as the
 staging candidate and pin its exact commit in app CI. Verify the staging MCP
