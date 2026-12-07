@@ -36,37 +36,25 @@ jobs:
                 !pr.head.ref.startsWith('release-please--')) {
               throw new Error('Expected an open same-repository Release Please branch');
             }
-            core.setOutput('branch', pr.head.ref);
+            core.setOutput('sha', pr.head.sha);
       - uses: actions/checkout@v4
         if: steps.release.outputs.prs_created == 'true'
         with:
-          ref: ${{ steps.release-pr.outputs.branch }}
+          ref: ${{ steps.release-pr.outputs.sha }}
       - uses: actions/setup-node@v4
         if: steps.release.outputs.prs_created == 'true'
         with:
           node-version: 22
-      - name: Generate and validate release PR manifests
+      - name: Validate release PR package
         if: steps.release.outputs.prs_created == 'true'
         run: |
-          node scripts/sync-manifests.mjs --write
+          node scripts/sync-manifests.mjs --check
           node scripts/validate.mjs
           node --test scripts/sync-manifests.test.mjs
           python3 -m unittest discover -s scripts -p 'test_*.py'
           python3 scripts/package.py
           npm exec --yes --package=@anthropic-ai/claude-code@2.1.282 -- claude plugin validate .
           npm exec --yes --package=@anthropic-ai/claude-code@2.1.282 -- claude plugin validate ./plugins/parcel
-      - name: Update generated manifests in release PR
-        if: steps.release.outputs.prs_created == 'true'
-        env:
-          RELEASE_BRANCH: ${{ steps.release-pr.outputs.branch }}
-        run: |
-          git add plugins/parcel/README.md plugins/parcel/plugin.json plugins/parcel/.codex-plugin/plugin.json plugins/parcel/.claude-plugin/plugin.json plugins/parcel/.mcp.json .agents/plugins/marketplace.json .claude-plugin/marketplace.json
-          if ! git diff --cached --quiet; then
-            git config user.name 'github-actions[bot]'
-            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'chore: regenerate release plugin manifests'
-            git push origin "HEAD:refs/heads/$RELEASE_BRANCH"
-          fi
       - uses: actions/checkout@v4
         if: steps.release.outputs.release_created == 'true'
         with:
