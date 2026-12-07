@@ -1,6 +1,8 @@
 # Parcel
 
-[Parcel](https://workinparcel.com/) helps you organize your job search. Compare roles, tailor resumes and cover letters, research companies, and practise interviews with your connected assistant. Install Parcel in ChatGPT, Codex, Claude, Claude Code, or Muse using the instructions below. After installation, sign in to Parcel and choose the access you want to give your assistant.
+[Parcel](https://workinparcel.com/) keeps your job search organized, from identifying promising roles to preparing for interviews. Bring your career profile, opportunities, tailored resumes, cover letters, and preparation together in one place. Work with your preferred assistant to compare roles, prepare stronger applications, and pick up where you left off with your saved work ready for the next step.
+
+Install Parcel in ChatGPT, Codex, Claude, Claude Code, or Muse using the instructions below. After installation, sign in to Parcel and choose the access you want to give your assistant.
 
 ## ChatGPT
 

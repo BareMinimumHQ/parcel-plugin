@@ -69,6 +69,7 @@ export function generatedManifests(plugin, mcp) {
     },
     "plugins/parcel/.claude-plugin/plugin.json": {
       ...shared,
+      description: plugin.shortDescription,
       displayName: plugin.displayName,
       icon: "./.claude-plugin/icon.png",
       documentationUrl: plugin.documentationUrl,

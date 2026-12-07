@@ -16,9 +16,10 @@ The repository-root `plugin.json` is the authoring source. Its root fields hold 
 
 | Source                                                                                      | Generated destination                                                   |
 | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| `name`, `version`, `description`, `author`, `homepage`, `repository`, `license`, `keywords` | Shared manifest metadata                                                |
+| `name`, `version`, `author`, `homepage`, `repository`, `license`, `keywords`                | Shared manifest metadata                                                |
 | `displayName`                                                                               | OpenAI interface and marketplace; Claude manifest and marketplace entry |
 | `description`, `shortDescription`, `author.name`                                            | OpenAI long description, subtitle, and developer name                   |
+| `shortDescription`                                                                          | Claude plugin manifest description                                     |
 | `homepage`, `supportUrl`, `privacyPolicyUrl`, `termsOfServiceUrl`                           | OpenAI listing URLs; corresponding Claude listing URLs                  |
 | `documentationUrl`                                                                          | Claude documentation link                                               |
 | `icon`                                                                                      | OpenAI logo and composer icon in both themes                            |
@@ -29,7 +30,7 @@ The repository-root `plugin.json` is the authoring source. Its root fields hold 
 
 `assets/logo.png` is the shared provider icon. Claude uses a copy at `.claude-plugin/icon.png` for its directory listing. Keep the two PNG files identical when updating the icon. Package validation compares their contents.
 
-The repository-root README.md is the user-documentation source. The same generation command copies it verbatim into plugins/parcel/README.md. Validation checks exact equality, including extracted release archives. Use absolute links that work in both locations; the shared README omits decorative bundled images to avoid Claude policy holds. CI and release checks require the copy to be current.
+The repository-root `README.md` is the user-documentation source. The generation command copies it verbatim into `plugins/parcel/README.md`. The Claude directory reads the README at that plugin root for the listing description, so put the full product overview before the installation instructions. Validation checks that the copy matches, including in extracted release archives. Use absolute links that work in both locations and omit decorative bundled images to avoid Claude policy holds.
 
 ## Checks and releases
 

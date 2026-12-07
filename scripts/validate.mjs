@@ -138,7 +138,6 @@ for (const manifest of [codex, claude]) {
   for (const field of [
     "name",
     "version",
-    "description",
     "author",
     "homepage",
     "repository",
@@ -152,6 +151,8 @@ for (const manifest of [codex, claude]) {
     );
   }
 }
+assert.equal(codex.description, portable.description);
+assert.equal(claude.description, codex.interface.shortDescription);
 assert.deepEqual(portable.extensions["com.openai"].interface, codex.interface);
 assert.deepEqual(
   portable.extensions["com.openai"].review,
