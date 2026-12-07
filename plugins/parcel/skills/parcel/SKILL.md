@@ -1,6 +1,6 @@
 ---
 name: parcel
-description: Use for any work with Parcel, including reading saved information, organizing a job search, preparing documents, researching companies, and practising interviews.
+description: Use when helping a user with their job search through Parcel, including organizing jobs, preparing documents, researching companies, and practising interviews.
 ---
 
 # Parcel
