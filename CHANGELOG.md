@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.2...v1.3.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* update the Parcel icon ([#34](https://github.com/BareMinimumHQ/parcel-plugin/issues/34)) ([6ef2d6a](https://github.com/BareMinimumHQ/parcel-plugin/commit/6ef2d6ad3997c365408f187808149222b5305b41))
+
 ## [1.3.2](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.1...v1.3.2) (2026-12-07)
 
 
