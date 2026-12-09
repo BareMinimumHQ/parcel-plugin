@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.4](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.3...v1.3.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* prefer the embedded document viewer ([#37](https://github.com/BareMinimumHQ/parcel-plugin/issues/37)) ([84b5d8b](https://github.com/BareMinimumHQ/parcel-plugin/commit/84b5d8b0d974301ae607c6f16cd69350bd47a7e1))
+
 ## [1.3.3](https://github.com/BareMinimumHQ/parcel-plugin/compare/v1.3.2...v1.3.3) (2026-12-08)
 
 
