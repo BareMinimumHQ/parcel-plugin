@@ -43,7 +43,9 @@ Updates to saved resources use JSON Patch. Read the [JSON Patch reference](refer
 
 Follow the discovered retry contract after an uncertain write, keeping its retry identity and intended content unchanged. If safe replay is unavailable, establish what was saved before writing again. On a conflict, read and reconcile current state rather than forcing an overwrite; ask for a choice if reconciliation would change the person's intent.
 
-Report what was prepared, reviewed, saved or left incomplete. Keep version details and retry keys internal. A confirmed save result is sufficient evidence of saving; avoid a redundant readback. Display saved documents through the host's supported presentation or the returned website handoff, noting any sign-in requirement. A fetched document is not necessarily displayed, and a chat view is not continuously synchronized with Parcel.
+Report what was prepared, reviewed, saved or left incomplete. Keep version details and retry keys internal. A confirmed save result is sufficient evidence of saving; avoid a redundant readback.
+
+When asked to show a saved Resume or Cover Letter, use Parcel's embedded PDF viewer first, including after a save when the person asks to see the result. If the host cannot show the viewer, or you cannot confirm that it appeared, offer the returned Parcel website link and note that it requires sign-in. A link in the tool result does not mean the viewer failed to appear. Do not generate a static image by default; use one when the person asks for a static preview. The viewer shows a saved snapshot, not unsaved edits or a live view.
 
 Include one concise, useful next step based on the request, priorities, Job status and current saved state. Use the Job's derived next action when relevant; Offer and Closed Jobs need no return to missing Interview preparation. For blocked work, name the concrete unblock step. An offer does not authorize further work.
 
